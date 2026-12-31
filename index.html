@@ -200,10 +200,10 @@
     <div class="header">
         <div>
             <h1>Rotherham Golf Club</h1>
-            <div class="subtitle" id="slotCounter">Practice Windows (showing 4 of 4 slots)</div>
+            <div class="subtitle" id="slotCounter">Practice Windows (showing 3 of 3 slots)</div>
         </div>
         <div class="snapshot-bar" onclick="forceRefresh()" style="cursor:pointer;" title="Tap to refresh">
-            Snapshot: <strong>31/12/2026 12:00:24</strong> &#x21bb;
+            Snapshot: <strong>31/12/2026 12:07:36</strong> &#x21bb;
         </div>
     </div>
 
@@ -235,29 +235,6 @@
             </thead>
             <tbody id="slotsBody">
                 
-        <tr id="row-2026-12-31-1250" class="slot-row" data-date="2026-12-31" data-daylight="184">
-            <td class="col-slot">
-                <div class="slot-time">12:50 </div>
-                <div class="slot-day">Thu 31/12</div>
-            </td>
-            <td class="col-round">
-                <div><span class="badge badge-18 round-badge">18 Holes</span></div>
-                <div class="daylight-text">3h 04m (Sunset 15:54)</div>
-            </td>
-            <td class="col-traffic">
-                <div class="traffic-line"><span class="traffic-label">Ahead:</span> <span style="color:#4b5563;">12:20 (3-ball)</span></div>
-                <div class="traffic-line"><span class="traffic-label">Behind:</span> <span style="color:#4b5563;">30m until 13:30 (2-ball)</span></div>
-            </td>
-            <td class="col-weather">
-                <div>5&deg;C (feels 1&deg;C)</div>
-                <div style="color:#6b7280;">12mph, 22% rain</div>
-            </td>
-            <td class="col-action">
-                <a href="https://rotherham.intelligentgolf.co.uk/memberbooking/?date=31-12-2026&course=1&group=1" target="_blank" class="book-btn">Book</a>
-            </td>
-        </tr>
-        
-
         <tr id="row-2026-12-31-1300" class="slot-row" data-date="2026-12-31" data-daylight="174">
             <td class="col-slot">
                 <div class="slot-time">13:00 </div>
@@ -333,7 +310,7 @@
     <script>
         let currentRoundFilter = '18';
         let currentDayFilter = 'all';
-        const totalSlots = 4;
+        const totalSlots = 3;
 
         function forceRefresh() {
             const cleanUrl = window.location.origin + window.location.pathname;
